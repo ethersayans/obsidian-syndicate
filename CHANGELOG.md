@@ -5,3 +5,4 @@
 - 2026-04-18: bump dependency versions
 - 2026-04-18: refactor contract for gas efficiency
 - 2026-04-19: configure hardhat network
+- 2026-04-19: improve error handling in deploy script
