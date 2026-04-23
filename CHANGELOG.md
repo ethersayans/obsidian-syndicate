@@ -7,3 +7,4 @@
 - 2026-04-19: configure hardhat network
 - 2026-04-19: improve error handling in deploy script
 - 2026-04-21: refactor contract for gas efficiency
+- 2026-04-23: add opensea metadata fields
