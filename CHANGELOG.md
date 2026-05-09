@@ -10,3 +10,4 @@
 - 2026-04-23: add opensea metadata fields
 - 2026-05-08: fix nonce handling in mint
 - 2026-05-08: improve error handling in deploy script
+- 2026-05-09: style landing page
